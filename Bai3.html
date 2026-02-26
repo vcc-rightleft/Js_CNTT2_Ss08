@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      const players = [
+        "Messi - Forward",
+        "Ronaldo - Forward",
+        "Neymar - Forward",
+        "De Bruyne - Midfielder",
+        "Kante - Midfielder",
+        "Van Dijk - Defender",
+        "Alisson - Goalkeeper",
+      ];
+      let position = prompt(
+        "Nhập vào vị trí (Forward, Midfielder, Defender, Goalkeeper):",
+      );
+      function filterPlayersByPosition(players, position) {
+        return players.filter((player) => player.split(" - ")[1] === position);
+      }
+      console.log(filterPlayersByPosition(players, position));
+    </script>
+  </body>
+</html>
